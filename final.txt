@@ -1,0 +1,1 @@
+{'CPU': 'https://www.amazon.com/dp/B0BCXX8LS6', 'MOTHERBOARD': 'https://www.amazon.com/dp/B09J2FS84T', 'RAM': 'https://www.amazon.com/dp/B0143UM4TC', 'GPU': 'https://www.amazon.com/dp/B0BFQ3RY14', 'STORAGE': 'https://www.amazon.com/dp/B07MFZY2F2', 'CASE': 'https://www.amazon.com/dp/B07TC76671', 'PSU': 'https://www.amazon.com/dp/B079H5WNXN'}
